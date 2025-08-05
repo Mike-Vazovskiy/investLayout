@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RealEstateInvest - Инвестиции в недвижимость</title>
+    <meta name="description" content="Профессиональные инвестиции в недвижимость с доходностью до 25% годовых">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    RealEstate<span class="logo-accent">Invest</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="#advantages" class="nav-link">Преимущества</a>
+                    <a href="#properties" class="nav-link">Объекты</a>
+                    <a href="#partners" class="nav-link">Партнеры</a>
+                    <a href="#about" class="nav-link">О нас</a>
+                </nav>
+
+                <div class="header-buttons">
+                    <button class="btn btn-outline">Войти</button>
+                    <button class="btn btn-premium">Начать инвестировать</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="nav-mobile" id="mobileMenu">
+                <nav class="nav-mobile-content">
+                    <a href="#advantages" class="nav-link">Преимущества</a>
+                    <a href="#properties" class="nav-link">Объекты</a>
+                    <a href="#partners" class="nav-link">Партнеры</a>
+                    <a href="#about" class="nav-link">О нас</a>
+                    <div class="mobile-buttons">
+                        <button class="btn btn-outline">Войти</button>
+                        <button class="btn btn-premium">Начать инвестировать</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Инвестируйте в <span class="text-gold">недвижимость</span> с максимальной прибылью
+                </h1>
+                <p class="hero-subtitle">
+                    Профессиональное управление вашими инвестициями. Доходность от 15% годовых. 
+                    Полная прозрачность и гарантии.
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-hero">
+                        Начать инвестировать
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    <button class="btn btn-outline-white">Смотреть объекты</button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-value">15-25%</div>
+                        <div class="stat-label">Годовая доходность</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🛡️</div>
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Гарантия безопасности</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-value">50M+</div>
+                        <div class="stat-label">Управляемых активов</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages" class="advantages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему выбирают именно нас</h2>
+                <p class="section-subtitle">
+                    Мы объединяем многолетний опыт, инновационные технологии и персональный подход 
+                    для максимизации вашей прибыли от инвестиций в недвижимость
+                </p>
+            </div>
+
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">📈</div>
+                    <h3 class="advantage-title">Высокая доходность</h3>
+                    <p class="advantage-description">
+                        Средняя доходность наших проектов составляет 15-25% годовых, что значительно превышает банковские депозиты
+                    </p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🛡️</div>
+                    <h3 class="advantage-title">Минимальные риски</h3>
+                    <p class="advantage-description">
+                        Все объекты проходят тщательную экспертизу. Мы работаем только с проверенными застройщиками и локациями
+                    </p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">👥</div>
+                    <h3 class="advantage-title">Команда экспертов</h3>
+                    <p class="advantage-description">
+                        15+ лет опыта в сфере недвижимости. Наша команда включает аналитиков, юристов и управляющих
+                    </p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">⏰</div>
+                    <h3 class="advantage-title">Полное сопровождение</h3>
+                    <p class="advantage-description">
+                        От выбора объекта до получения прибыли - мы ведем вас на каждом этапе инвестиционного процесса
+                    </p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🏆</div>
+                    <h3 class="advantage-title">Лицензии и сертификаты</h3>
+                    <p class="advantage-description">
+                        Все необходимые лицензии для управления инвестициями. Члены профессиональных ассоциаций
+                    </p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📊</div>
+                    <h3 class="advantage-title">Прозрачная отчетность</h3>
+                    <p class="advantage-description">
+                        Регулярные отчеты о состоянии ваших инвестиций. Полная прозрачность всех операций
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Актуальные объекты для инвестирования</h2>
+                <p class="section-subtitle">
+                    Тщательно отобранные объекты недвижимости с высоким потенциалом роста стоимости и стабильной доходностью
+                </p>
+            </div>
+
+            <div class="properties-grid">
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="images/property-1.jpg" alt="ЖК Премиум Плаза">
+                        <div class="property-badge">Топ объект</div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">ЖК "Премиум Плаза"</h3>
+                        <p class="property-location">📍 Москва, ЦАО</p>
+                        <div class="property-stats">
+                            <div class="property-stat">
+                                <span class="stat-label">Доходность:</span>
+                                <span class="stat-value text-gold">22% годовых</span>
+                            </div>
+                            <div class="property-stat">
+                                <span class="stat-label">Мин. инвестиция:</span>
+                                <span class="stat-value">5 млн ₽</span>
+                            </div>
+                            <div class="property-stat">
+                                <span class="stat-label">Срок:</span>
+                                <span class="stat-value">24 месяца</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="images/property-2.jpg" alt="Бизнес-центр Северная башня">
+                        <div class="property-badge">Новинка</div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">БЦ "Северная башня"</h3>
+                        <p class="property-location">📍 СПб, Приморский р-н</p>
+                        <div class="property-stats">
+                            <div class="property-stat">
+                                <span class="stat-label">Доходность:</span>
+                                <span class="stat-value text-gold">18% годовых</span>
+                            </div>
+                            <div class="property-stat">
+                                <span class="stat-label">Мин. инвестиция:</span>
+                                <span class="stat-value">3 млн ₽</span>
+                            </div>
+                            <div class="property-stat">
+                                <span class="stat-label">Срок:</span>
+                                <span class="stat-value">36 месяцев</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="images/property-3.jpg" alt="ТЦ Золотая миля">
+                        <div class="property-badge">Скоро завершение</div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">ТЦ "Золотая миля"</h3>
+                        <p class="property-location">📍 Казань, центр</p>
+                        <div class="property-stats">
+                            <div class="property-stat">
+                                <span class="stat-label">Доходность:</span>
+                                <span class="stat-value text-gold">25% годовых</span>
+                            </div>
+                            <div class="property-stat">
+                                <span class="stat-label">Мин. инвестиция:</span>
+                                <span class="stat-value">7 млн ₽</span>
+                            </div>
+                            <div class="property-stat">
+                                <span class="stat-label">Срок:</span>
+                                <span class="stat-value">18 месяцев</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши партнеры и клиенты</h2>
+                <p class="section-subtitle">
+                    Мы работаем с ведущими банками, застройщиками и инвестиционными фондами России
+                </p>
+            </div>
+
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <div class="partner-logo">🏦</div>
+                    <h3 class="partner-name">Сбербанк</h3>
+                    <p class="partner-description">Официальный партнер по ипотечному кредитованию</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🏗️</div>
+                    <h3 class="partner-name">ПИК</h3>
+                    <p class="partner-description">Эксклюзивные условия на объекты застройщика</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🏪</div>
+                    <h3 class="partner-name">ВТБ</h3>
+                    <p class="partner-description">Банковское сопровождение сделок</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🏢</div>
+                    <h3 class="partner-name">ФСК Лидер</h3>
+                    <p class="partner-description">Стратегическое партнерство в развитии проектов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Отзывы наших инвесторов</h2>
+                <p class="section-subtitle">
+                    Истории успеха тех, кто уже доверил нам свои инвестиции 
+                    и получает стабильный доход от недвижимости
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        За 2 года сотрудничества получил доходность 45%. Команда профессионально ведет все процессы, 
+                        я получаю регулярные отчеты и полностью доверяю их экспертизе.
+                    </p>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-name">Александр Петров</div>
+                        <div class="author-position">Предприниматель</div>
+                        <div class="author-investment">Инвестировано: 15 млн ₽</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        Начинала с небольшой суммы, сейчас мой портфель вырос в 3 раза. Особенно ценю прозрачность 
+                        всех операций и возможность отслеживать доходность в реальном времени.
+                    </p>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-name">Мария Васильева</div>
+                        <div class="author-position">IT-директор</div>
+                        <div class="author-investment">Инвестировано: 8 млн ₽</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        Инвестирую через компанию уже 4 года. Стабильная доходность, минимальные риски, отличный сервис. 
+                        Рекомендую всем своим знакомым.
+                    </p>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-name">Игорь Соколов</div>
+                        <div class="author-position">Владелец бизнеса</div>
+                        <div class="author-investment">Инвестировано: 25 млн ₽</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials-stats">
+                <div class="stats-card">
+                    <h3 class="stats-title">Средняя доходность наших клиентов</h3>
+                    <div class="stats-value">19.5%</div>
+                    <p class="stats-description">годовых за последние 3 года работы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Начните инвестировать уже сегодня</h2>
+                <p class="cta-subtitle">
+                    Получите персональную консультацию и подберите оптимальную стратегию 
+                    инвестирования в недвижимость под ваши цели и бюджет
+                </p>
+
+                <div class="cta-layout">
+                    <!-- Form -->
+                    <div class="cta-form">
+                        <h3 class="form-title">Оставьте заявку на консультацию</h3>
+                        <form class="contact-form" id="contactForm">
+                            <input type="email" placeholder="Ваш email" class="form-input" required>
+                            <input type="tel" placeholder="Ваш телефон" class="form-input">
+                            <button type="submit" class="btn btn-luxury">
+                                Получить консультацию
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </form>
+                        <p class="form-note">Мы свяжемся с вами в течение 30 минут</p>
+                    </div>
+
+                    <!-- Contacts -->
+                    <div class="cta-contacts">
+                        <h3 class="contacts-title">Или свяжитесь с нами напрямую</h3>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-info">
+                                    <div class="contact-value">+7 (495) 123-45-67</div>
+                                    <div class="contact-description">Звонки 24/7</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">✉️</div>
+                                <div class="contact-info">
+                                    <div class="contact-value">invest@realestateinvest.ru</div>
+                                    <div class="contact-description">Ответим в течение часа</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">💬</div>
+                                <div class="contact-info">
+                                    <div class="contact-value">WhatsApp / Telegram</div>
+                                    <div class="contact-description">Мгновенная связь</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="special-offer">
+                            <h4 class="offer-title">Специальное предложение</h4>
+                            <p class="offer-description">
+                                При инвестиции от 5 млн рублей до конца месяца - 
+                                бесплатное юридическое сопровождение сделки
+                            </p>
+                            <div class="offer-value">Экономия до 150 000 ₽</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        RealEstate<span class="logo-accent">Invest</span>
+                    </div>
+                    <p class="footer-description">
+                        Профессиональное управление инвестициями в недвижимость с гарантированной доходностью от 15% годовых
+                    </p>
+                    <div class="footer-licenses">
+                        <div class="license">Лицензия ЦБ РФ № 123456</div>
+                        <div class="license">Член СРО "Российские инвестиции"</div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Инвестиции в жилую недвижимость</a></li>
+                        <li><a href="#" class="footer-link">Коммерческая недвижимость</a></li>
+                        <li><a href="#" class="footer-link">Управление портфелем</a></li>
+                        <li><a href="#" class="footer-link">Консультации экспертов</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Компания</h4>
+                    <ul class="footer-links">
+                        <li><a href="#advantages" class="footer-link">О нас</a></li>
+                        <li><a href="#partners" class="footer-link">Партнеры</a></li>
+                        <li><a href="#" class="footer-link">Карьера</a></li>
+                        <li><a href="#" class="footer-link">Новости</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Контакты</h4>
+                    <div class="footer-contacts">
+                        <div class="footer-contact">
+                            <span class="contact-label">Телефон:</span>
+                            <span class="contact-value">+7 (495) 123-45-67</span>
+                        </div>
+                        <div class="footer-contact">
+                            <span class="contact-label">Email:</span>
+                            <span class="contact-value">invest@realestateinvest.ru</span>
+                        </div>
+                        <div class="footer-contact">
+                            <span class="contact-label">Адрес:</span>
+                            <span class="contact-value">Москва, ул. Тверская, 15</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 RealEstateInvest. Все права защищены.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#" class="legal-link">Политика конфиденциальности</a>
+                    <a href="#" class="legal-link">Пользовательское соглашение</a>
+                    <a href="#" class="legal-link">Раскрытие информации</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
